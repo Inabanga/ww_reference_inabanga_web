@@ -1,0 +1,40 @@
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.idea/
+.vscode/
+
+# Environment and secrets
+.env
+.env.*
+application/config/config.php
+application/config/database.php
+
+# CodeIgniter runtime files
+application/cache/*
+!application/cache/.htaccess
+!application/cache/index.html
+application/logs/*
+!application/logs/index.html
+
+# Generated uploads and exports
+uploads/*
+!uploads/.gitkeep
+*.xls
+*.xlsx
+*.csv
+*.sql
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+# Dependency directories
+/vendor/
+node_modules/

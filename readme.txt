@@ -1,0 +1,11 @@
+TRUNCATE TABLE customer_ledger;
+TRUNCATE TABLE meter_reading;
+TRUNCATE TABLE setup_application_installation;
+TRUNCATE TABLE setup_application_installation_details;
+TRUNCATE TABLE setup_application_installation_discount_details;
+TRUNCATE TABLE setup_application_installation_plumber_details;
+TRUNCATE TABLE payment_main;
+TRUNCATE TABLE payment_details;
+TRUNCATE TABLE promissory_main;
+TRUNCATE TABLE promissory_details;
+TRUNCATE TABLE ledger;
